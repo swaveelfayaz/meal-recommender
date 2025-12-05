@@ -1,0 +1,16 @@
+meal_id,name,calories,protein,carbs,fat,vegetarian,cuisine,cost,avg_rating,times_rated
+1,Chicken Biryani,600,35,70,15,no,Indian,150,0.0,0
+2,Paneer Butter Masala,400,20,35,18,yes,Indian,120,0.0,0
+3,Dal Makhani,350,15,45,12,yes,Indian,100,0.0,0
+4,Egg Fried Rice,450,18,55,16,no,Asian,100,0.0,0
+5,Vegetable Fried Rice,380,10,60,12,yes,Asian,80,0.0,0
+6,Grilled Chicken,350,45,10,12,no,Continental,140,0.0,0
+7,Veg Sandwich,280,12,40,8,yes,Continental,70,0.0,0
+8,Mutton Curry,500,40,30,20,no,Indian,180,0.0,0
+9,Idli Sambar,250,8,40,5,yes,Indian,50,0.0,0
+10,Chole Bhature,550,18,75,20,yes,Indian,90,0.0,0
+11,Fish Curry,420,38,25,15,no,Indian,160,5.0,1
+12,Vegetable Soup,200,8,30,6,yes,Continental,60,0.0,0
+13,Tandoori Chicken,380,48,5,18,no,Indian,130,0.0,0
+14,Aloo Gobi,300,10,45,10,yes,Indian,70,0.0,0
+15,Garlic Naan,300,8,45,10,yes,Indian,80,0.0,0
